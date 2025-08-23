@@ -1,4 +1,4 @@
-# 🧠 Semantic Search with LangChain
+# 🧠 Semantic Search on Files with LangChain
 
 This project demonstrates how to build a **semantic search system** using [LangChain](https://www.langchain.com/).  
 Unlike traditional keyword search, semantic search understands the **meaning** of queries and retrieves the most relevant results.
